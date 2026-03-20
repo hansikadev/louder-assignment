@@ -1,0 +1,16 @@
+.DS_Store
+node_modules
+.env
+.env.local
+
+# Backend
+backend/node_modules
+backend/.env
+backend/npm-debug.log
+
+# Frontend
+frontend/node_modules
+frontend/.env
+frontend/.env.local
+frontend/build
+frontend/npm-debug.log
